@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f3">
+  <title>iSKABUYAO — Scholarship Management</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="iSKABUYAO home" data-page="Overview">
+        <span class="brand-mark">i<span>K</span></span>
+        <span class="brand-copy"><strong>iSKABUYAO</strong><small>Scholarship portal</small></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-page="Overview"><span class="nav-icon">⌂</span>Overview</button>
+        <button class="nav-link" data-page="Applications"><span class="nav-icon">▤</span>Applications <span class="nav-count">36</span></button>
+        <button class="nav-link" data-page="Documents"><span class="nav-icon">▧</span>Document review <span class="nav-count alert">3</span></button>
+        <button class="nav-link" data-page="Disbursements"><span class="nav-icon">₱</span>Disbursements</button>
+        <button class="nav-link" data-page="Announcements"><span class="nav-icon">◉</span>Announcements</button>
+        <button class="nav-link" data-page="Calendar"><span class="nav-icon">▦</span>Scholarship calendar</button>
+        <button class="nav-link" data-page="Community"><span class="nav-icon">◎</span>Community forum</button>
+      </nav>
+      <div class="side-label admin-label">ADMINISTRATION</div>
+      <nav class="main-nav" aria-label="Administration">
+        <button class="nav-link" data-page="Users"><span class="nav-icon">♙</span>Users &amp; security</button>
+        <button class="nav-link" data-page="Prototype notes"><span class="nav-icon">ⓘ</span>Prototype notes</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="demo-card"><span class="demo-dot"></span><div><strong>Prototype mode</strong><small>Sample data only</small></div></div>
+        <div class="user-card"><div class="avatar avatar-green">MC</div><div class="user-copy"><strong>Maria Cruz</strong><small>CYDC Administrator</small></div><button class="more-button" aria-label="Account options">···</button></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Toggle navigation">☰</button>
+        <div class="breadcrumb"><span>iSKABUYAO</span><span class="crumb-slash">/</span><strong id="currentPage">Overview</strong></div>
+        <div class="top-actions">
+          <span class="demo-pill"><span></span> DEMO ENVIRONMENT</span>
+          <button class="icon-button notification-button" aria-label="Notifications" id="notificationsButton">♧<i></i></button>
+          <div class="avatar avatar-green top-avatar">MC</div>
+        </div>
+      </header>
+      <div class="content" id="content"></div>
+      <footer class="footer"><span>iSKABUYAO <span class="footer-dot">·</span> Prototype v0.1</span><span>All displayed records are fictional demo data</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close dialog">×</button>
+      <div id="modalContent"></div>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
